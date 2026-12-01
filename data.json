@@ -41,16 +41,6 @@
    "w": "Vin"
   },
   {
-   "d": "2026-11-04",
-   "k": "IG/FB",
-   "f": "Reel",
-   "t": "Reel (nicht im Plan)",
-   "s": "ashwagandha",
-   "n": "",
-   "st": "veröffentlicht",
-   "w": "Elisabeth"
-  },
-  {
    "d": "2026-11-05",
    "k": "IG/FB",
    "f": "Karussell",
@@ -131,16 +121,6 @@
    "w": "Vin"
   },
   {
-   "d": "2026-11-12",
-   "k": "IG/FB",
-   "f": "Karussell",
-   "t": "Karussell (nicht im Plan)",
-   "s": "baldrian",
-   "n": "",
-   "st": "veröffentlicht",
-   "w": "Vin"
-  },
-  {
    "d": "2026-11-13",
    "k": "IG/FB",
    "f": "Reel",
@@ -209,16 +189,6 @@
    "n": "",
    "st": "veröffentlicht",
    "w": "Vin"
-  },
-  {
-   "d": "2026-11-18",
-   "k": "IG/FB",
-   "f": "Reel",
-   "t": "Reel (nicht im Plan)",
-   "s": "bittermelone",
-   "n": "",
-   "st": "veröffentlicht",
-   "w": "Elisabeth"
   },
   {
    "d": "2026-11-19",
@@ -348,16 +318,6 @@
    "s": "bittermelone",
    "n": "",
    "st": "geplant",
-   "w": "Vin"
-  },
-  {
-   "d": "2026-11-29",
-   "k": "IG/FB",
-   "f": "Karussell",
-   "t": "Karussell (nicht im Plan)",
-   "s": "bittermelone",
-   "n": "",
-   "st": "veröffentlicht",
    "w": "Vin"
   },
   {
@@ -885,5 +845,5 @@
   "2026-12-21",
   "2027-01-03"
  ],
- "stand": "30.11.2026"
+ "stand": "01.12.2026"
 }
