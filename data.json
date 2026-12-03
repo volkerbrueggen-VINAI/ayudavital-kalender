@@ -803,6 +803,27 @@
  ],
  "themes": [
   {
+   "a": "2026-11-30",
+   "b": "2026-12-06",
+   "t": "Sendung & Marke · AyudaVital live bei HSE",
+   "s": "sendung",
+   "n": "Thema"
+  },
+  {
+   "a": "2026-12-07",
+   "b": "2026-12-13",
+   "t": "Weihrauch · Draußen im Winter",
+   "s": "weihrauch",
+   "n": "Thema · Produktwoche Weihrauch"
+  },
+  {
+   "a": "2026-12-14",
+   "b": "2026-12-20",
+   "t": "Feiertage · Die längste Nacht",
+   "s": "feiertage",
+   "n": "Thema"
+  },
+  {
    "a": "2027-01-04",
    "b": "2027-01-17",
    "t": "Triphala · Feste Zeiten im Januar",
@@ -835,5 +856,5 @@
   "2026-12-21",
   "2027-01-03"
  ],
- "stand": "02.12.2026"
+ "stand": "03.12.2026"
 }

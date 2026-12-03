@@ -61,7 +61,7 @@ D.events.filter(e=>e.d===s).forEach(e=>x+=`<span class="chip ${cls(e)} ${e.k==='
 if(s===D.pause[0])x+=`<span class="theme">Pause bis ${fmt(D.pause[1])}</span>`;
 
 h+=x+'</div>'}return h+'</div></div>'}
-let H='';[[2026,10],[2026,11],[2027,0],[2027,1]].forEach(([y,m])=>H+=month(y,m));
+let H='';{const n=new Date();let y=n.getFullYear(),m=n.getMonth();if(y*12+m<2026*12+10){y=2026;m=10}const last=[...D.events.map(e=>e.d),...D.themes.map(t=>t.b)].sort().pop();const ly=+last.slice(0,4),lm=+last.slice(5,7)-1;while(y*12+m<=ly*12+lm){H+=month(y,m);m++;if(m>11){m=0;y++}}}
 document.getElementById('m').innerHTML=H;
 const set=h=>{document.body.classList.toggle('hse-view',h);document.getElementById('b-hse').classList.toggle('on',h);document.getElementById('b-team').classList.toggle('on',!h)};
 document.getElementById('b-hse').onclick=()=>set(true);document.getElementById('b-team').onclick=()=>set(false);
