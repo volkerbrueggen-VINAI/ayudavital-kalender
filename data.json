@@ -387,7 +387,7 @@
    "t": "Ayurveda Friday: Ritual am Sendetag",
    "s": "sendung",
    "n": "",
-   "st": "geplant",
+   "st": "veröffentlicht",
    "w": "Elisabeth"
   },
   {
@@ -407,7 +407,7 @@
    "t": "Folge 12 · Ayurveda in Deutschland",
    "s": "grundlagen",
    "n": "",
-   "st": "eingeplant",
+   "st": "veröffentlicht",
    "w": "Volker"
   },
   {
@@ -856,5 +856,5 @@
   "2026-12-21",
   "2027-01-03"
  ],
- "stand": "04.12.2026"
+ "stand": "05.12.2026"
 }
