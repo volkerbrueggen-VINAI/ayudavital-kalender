@@ -427,7 +427,7 @@
    "t": "Drinnen ist es warm. Warum trotzdem raus?",
    "s": "weihrauch",
    "n": "",
-   "st": "geplant",
+   "st": "veröffentlicht",
    "w": "Vin"
   },
   {
@@ -457,7 +457,7 @@
    "t": "Was hat Vitamin C mit Knorpel zu tun?",
    "s": "weihrauch",
    "n": "",
-   "st": "geplant",
+   "st": "eingeplant",
    "w": "Vin"
   },
   {
@@ -497,7 +497,7 @@
    "t": "Vitamin C (Mikronährstoff)",
    "s": "weihrauch",
    "n": "",
-   "st": "geplant",
+   "st": "eingeplant",
    "w": "Volker"
   },
   {
@@ -537,7 +537,7 @@
    "t": "Folge 13 · Drei Säulen",
    "s": "grundlagen",
    "n": "",
-   "st": "geplant",
+   "st": "eingeplant",
    "w": "Volker"
   },
   {
@@ -567,7 +567,7 @@
    "t": "Folge 14 · Warum der Ayurveda im Winter anders isst",
    "s": "grundlagen",
    "n": "",
-   "st": "geplant",
+   "st": "eingeplant",
    "w": "Volker"
   },
   {
@@ -617,7 +617,7 @@
    "t": "Triphala",
    "s": "triphala",
    "n": "",
-   "st": "geplant",
+   "st": "entwurf",
    "w": "Volker"
   },
   {
@@ -638,16 +638,6 @@
    "s": "grundlagen",
    "n": "",
    "st": "geplant",
-   "w": "Volker"
-  },
-  {
-   "d": "2027-01-12",
-   "k": "YT/TT",
-   "f": "Pflanzenfilm",
-   "t": "Triphala (nicht im Plan)",
-   "s": "triphala",
-   "n": "",
-   "st": "entwurf",
    "w": "Volker"
   },
   {
@@ -856,5 +846,5 @@
   "2026-12-21",
   "2027-01-03"
  ],
- "stand": "07.12.2026"
+ "stand": "08.12.2026"
 }
