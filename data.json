@@ -437,7 +437,7 @@
    "t": "Warm eingepackt nach draußen",
    "s": "weihrauch",
    "n": "",
-   "st": "geplant",
+   "st": "veröffentlicht",
    "w": "Elisabeth"
   },
   {
@@ -447,7 +447,7 @@
    "t": "Indischer Weihrauch",
    "s": "weihrauch",
    "n": "",
-   "st": "eingeplant",
+   "st": "veröffentlicht",
    "w": "Volker"
   },
   {
@@ -467,7 +467,7 @@
    "t": "Indischer Weihrauch (Reel-Fassung)",
    "s": "weihrauch",
    "n": "",
-   "st": "geplant",
+   "st": "eingeplant",
    "w": "Volker"
   },
   {
@@ -617,7 +617,7 @@
    "t": "Triphala",
    "s": "triphala",
    "n": "",
-   "st": "entwurf",
+   "st": "eingeplant",
    "w": "Volker"
   },
   {
@@ -637,7 +637,7 @@
    "t": "Folge 15 · Die fünf Elemente",
    "s": "grundlagen",
    "n": "",
-   "st": "geplant",
+   "st": "eingeplant",
    "w": "Volker"
   },
   {
@@ -667,7 +667,7 @@
    "t": "Cholin (Mikronährstoff)",
    "s": "triphala",
    "n": "",
-   "st": "geplant",
+   "st": "eingeplant",
    "w": "Volker"
   },
   {
@@ -846,5 +846,5 @@
   "2026-12-21",
   "2027-01-03"
  ],
- "stand": "08.12.2026"
+ "stand": "09.12.2026"
 }
