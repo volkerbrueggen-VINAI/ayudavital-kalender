@@ -839,22 +839,57 @@
   },
   {
    "a": "2027-02-01",
+   "b": "2027-02-07",
+   "t": "Sendung & Marke I · Es wird wieder heller",
+   "s": "sendung",
+   "n": "Thema"
+  },
+  {
+   "a": "2027-02-08",
    "b": "2027-02-14",
-   "t": "Sendung & Marke · Fenchel-Kümmel bei HSE (nur nach Bestätigung)",
+   "t": "Sendung & Marke II · AyudaVital live bei HSE (nur nach Bestätigung)",
    "s": "sendung",
    "n": "Thema"
   },
   {
    "a": "2027-02-15",
+   "b": "2027-02-21",
+   "t": "Ingwer I · Februar draußen",
+   "s": "ingwer",
+   "n": "Thema"
+  },
+  {
+   "a": "2027-02-22",
    "b": "2027-02-28",
-   "t": "Ingwer mit Vitamin C · Februar draußen",
+   "t": "Ingwer II · Ardraka und Shunthi – Ingwer in der Küche",
    "s": "ingwer",
    "n": "Thema · YT-Produktwoche Ingwer"
+  },
+  {
+   "a": "2027-03-01",
+   "b": "2027-03-14",
+   "t": "Kurkuma · Gelb in der Küche",
+   "s": "kurkuma",
+   "n": "Thema"
+  },
+  {
+   "a": "2027-03-15",
+   "b": "2027-03-28",
+   "t": "Amla mit Biotin & Zink",
+   "s": "amla",
+   "n": "Thema"
+  },
+  {
+   "a": "2027-03-29",
+   "b": "2027-04-04",
+   "t": "Sendung & Marke (nur nach HSE-Bestätigung)",
+   "s": "sendung",
+   "n": "Thema"
   }
  ],
  "pause": [
   "2026-12-21",
   "2027-01-03"
  ],
- "stand": "16.12.2026"
+ "stand": "17.12.2026"
 }
